@@ -1,0 +1,23 @@
+# Build output (recreate with mingw32-make)
+/obj/
+/dist/
+
+# The Bad Apple video and data extracted from it. Copyrighted, so never committed.
+# To recreate: run frame.py -> resize.py -> make_bin.py, then move
+#              badapple_atlas.bin to chocolate-doom-*/src/.
+#              badapple_frames.bin, for zooming, comes from frame.py -> make_frames.py.
+/Bad_Apple.mp4
+/Bad_Apple_frames/
+/Bad_Apple_resized_frames/
+badapple_atlas.bin
+badapple_frames.bin
+
+# Pictures and videos comparing matching methods
+/compare/
+
+# Game data
+*.wad
+
+__pycache__/
+.vs/
+.vscode/
