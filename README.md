@@ -2,6 +2,8 @@
 
 **Doom and Bad Apple. What else?**
 
+![Playing Doom, then zooming in until the monster turns out to be made of Bad Apple frames](docs/demo.gif)
+
 People run Doom on everything. People play Bad Apple!! on everything. Sooner or later someone had to run Doom *on* Bad Apple.
 
 This is [Chocolate Doom](https://www.chocolate-doom.org/) 3.1.1, except it has no pixels anymore. It has up to **307,200 tiny Bad Apple frames**, picked again for every picture, in real time. It is fully playable. You can absolutely die in it.
